@@ -1,6 +1,6 @@
 # Java Tic Tac Toe
 
-A simple console-based Tic Tac Toe game built using Java.
+A simple console-based Tic Tac Toe game built using java to practice object-oriented programming, arrays, loops, methods, and game logic.
 
 ## Features
 - Two-player gameplay
@@ -17,6 +17,13 @@ A simple console-based Tic Tac Toe game built using Java.
 - Nested Loops
 - Boolean Methods
 - Input Validation
+
+## Future Improvments
+- Add an AI opponent (Minimax algorithum)
+- Covert the game into Java Swing GUI
+- Add a real-time score counter
+- Allow the players to restart the game without restarting the program
+- Add player names instaed of X and O
 
 ## How to Run
 
