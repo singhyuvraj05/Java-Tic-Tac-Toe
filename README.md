@@ -18,12 +18,12 @@ A simple console-based Tic Tac Toe game built using java to practice object-orie
 - Boolean Methods
 - Input Validation
 
-## Future Improvments
-- Add an AI opponent (Minimax algorithum)
-- Covert the game into Java Swing GUI
+## Future Improvements
+- Add an AI opponent (Minimax algorithm)
+- Convert the game into Java Swing GUI
 - Add a real-time score counter
 - Allow the players to restart the game without restarting the program
-- Add player names instaed of X and O
+- Add player names instead of X and O
 
 ## How to Run
 
